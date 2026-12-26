@@ -1,44 +1,171 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Norme sulla Privacy - CashBox</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Norme sulla Privacy — CashBox</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #1f2937; }
-    h1, h2 { color: #111827; }
-    a { color: #2563eb; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .top-nav { margin-bottom: 24px; font-size: 0.95em; }
-    footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #e5e7eb; font-size: 0.9em; color: #6b7280; }
-  </style>
-</head>
-<body>
-  <div class="top-nav">
-    <a href="https://cashbox-1.ai.studio">&larr; Torna a CashBox</a>
-  </div>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent-1: #6366f1;
+      --accent-2: #06b6d4;
+      --border: #334155;
+    }
 
-  <h1>Norme sulla Privacy di CashBox</h1>
-  <p><strong>Ultimo aggiornamento:</strong> Dicembre 2026</p>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-  <h2>1. Titolare e Contatti</h2>
-  <p>L'applicazione <strong>CashBox</strong> (<a href="https://cashbox-1.ai.studio">https://cashbox-1.ai.studio</a>) è sviluppata e gestita da <strong>HexaByte</strong>. Per qualsiasi richiesta relativa alla privacy o al trattamento dei dati, è possibile contattare il supporto all'indirizzo: <a href="mailto:cashbox-support@googlegroups.com">cashbox-support@googlegroups.com</a>.</p>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #1e1b4b, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      padding: 24px 16px 48px;
+    }
 
-  <h2>2. Dati raccolti e utilizzo delle API Google</h2>
-  <p>CashBox utilizza l'autenticazione Google (OAuth 2.0) esclusivamente per identificare l'utente e consentire il salvataggio dei dati applicativi nel suo spazio cloud personale.</p>
-  <ul>
-    <li><strong>Dati del profilo base:</strong> indirizzo email e identificativo utente per gestire l'accesso all'applicazione.</li>
-    <li><strong>Accesso a Google Drive (scope <code>drive.file</code>):</strong> CashBox richiede esclusivamente l'autorizzazione per creare, leggere e modificare i soli file creati o aperti direttamente dall'applicazione stessa. CashBox non accede, non legge e non modifica altri file presenti sul Google Drive dell'utente.</li>
-  </ul>
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+    }
 
-  <h2>3. Conservazione e condivisione dei dati</h2>
-  <p>I dati inseriti dall'utente (cashback, coupon, ricevute o appunti gestionali) vengono salvati nell'account Google Drive dell'utente e/o nell'infrastruttura tecnica necessaria al funzionamento dell'app. I dati dell'utente non vengono venduti, ceduti né condivisi con terze parti a scopi pubblicitari o di profilazione.</p>
+    .top-nav {
+      margin-bottom: 18px;
+    }
 
-  <h2>4. Revoca dei permessi e cancellazione</h2>
-  <p>L'utente può revocare in qualsiasi momento l'accesso di CashBox al proprio account Google tramite le <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">impostazioni di sicurezza dell'account Google</a> ed eliminare direttamente i file generati dall'app dal proprio Google Drive.</p>
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #38bdf8;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: opacity 0.15s ease;
+    }
 
-  <footer>
-    <p><a href="https://cashbox-1.ai.studio">Home Page CashBox</a> | <a href="terms.html">Termini di Servizio</a> | &copy; 2026 HexaByte</p>
-  </footer>
-</body>
-</html>
+    .back-link:hover {
+      opacity: 0.8;
+      text-decoration: underline;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      line-height: 1.25;
+      margin-bottom: 6px;
+    }
+
+    .updated {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    section {
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 1.12rem;
+      color: #e2e8f0;
+      margin-bottom: 6px;
+    }
+
+    p {
+      color: #cbd5e1;
+      font-size: 0.98rem;
+    }
+
+    ul {
+      margin: 8px 0 0 20px;
+      color: #cbd5e1;
+      font-size: 0.96rem;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    code {
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1px 6px;
+      font-size: 0.9em;
+      color: #7dd3fc;
+    }
+
+    a.inline-link {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a.inline-link:hover {
+      text-decoration: underline;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.92;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background: rgba(148, 163, 184, 0.14);
+      color: var(--text);
+      border: 1px solid
