@@ -168,4 +168,96 @@
     .btn-secondary {
       background: rgba(148, 163, 184, 0.14);
       color: var(--text);
-      border: 1px solid
+      border: 1px solid var(--border);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 24px 18px;
+      }
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="top-nav">
+      <a class="back-link" href="https://cashbox-hb.web.app">← Torna a CashBox</a>
+    </div>
+
+    <header>
+      <span class="badge">HexaByte</span>
+      <h1>Norme sulla Privacy di CashBox</h1>
+      <p class="updated">Ultimo aggiornamento: Dicembre 2026</p>
+    </header>
+
+    <section>
+      <h2>1. Titolare e Contatti</h2>
+      <p>
+        L'applicazione <strong>CashBox</strong>
+        (<a class="inline-link" href="https://cashbox-hb.web.app" target="_blank" rel="noopener noreferrer">https://cashbox-hb.web.app</a>)
+        è sviluppata e gestita da <strong>HexaByte</strong>. Per qualsiasi richiesta relativa
+        alla privacy o al trattamento dei dati, è possibile contattare il supporto all'indirizzo:
+        <a class="inline-link" href="mailto:cashbox-support@googlegroups.com">cashbox-support@googlegroups.com</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Dati raccolti e utilizzo delle API Google</h2>
+      <p>
+        CashBox utilizza l'autenticazione Google (OAuth 2.0) esclusivamente per identificare
+        l'utente e consentire il salvataggio dei dati applicativi nel suo spazio cloud personale.
+      </p>
+      <ul>
+        <li>
+          <strong>Dati del profilo base:</strong> indirizzo email e identificativo utente per
+          gestire l'accesso all'applicazione.
+        </li>
+        <li>
+          <strong>Accesso a Google Drive (scope <code>drive.file</code>):</strong> CashBox richiede
+          esclusivamente l'autorizzazione per creare, leggere e modificare i soli file creati o
+          aperti direttamente dall'applicazione stessa. CashBox non accede, non legge e non
+          modifica altri file presenti sul Google Drive dell'utente.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Conservazione e condivisione dei dati</h2>
+      <p>
+        I dati inseriti dall'utente (cashback, coupon, ricevute o appunti gestionali) vengono
+        salvati nell'account Google Drive dell'utente e/o nell'infrastruttura tecnica necessaria
+        al funzionamento dell'app. I dati dell'utente non vengono venduti, ceduti né condivisi
+        con terze parti a scopi pubblicitari o di profilazione.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Revoca dei permessi e cancellazione</h2>
+      <p>
+        L'utente può revocare in qualsiasi momento l'accesso di CashBox al proprio account Google
+        tramite le impostazioni di sicurezza dell'account Google ed eliminare direttamente i file
+        generati dall'app dal proprio Google Drive.
+      </p>
+    </section>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="https://cashbox-hb.web.app">Apri CashBox</a>
+      <a class="btn btn-secondary" href="mailto:cashbox-support@googlegroups.com">Contatta il supporto</a>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 HexaByte — CashBox
+  </footer>
+</body>
+</html>
