@@ -3,213 +3,159 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Termini di Servizio — CashBox</title>
+  <title>Termini e Condizioni d'Uso — CashBox</title>
   <style>
     :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-      --accent-1: #6366f1;
-      --accent-2: #06b6d4;
-      --border: #334155;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --border: #e2e8f0;
     }
-
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
-
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at top right, #1e1b4b, var(--bg) 55%);
+      background-color: var(--bg);
       color: var(--text);
-      line-height: 1.65;
       min-height: 100vh;
-      padding: 24px 16px 48px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 32px 20px;
     }
-
     .container {
-      max-width: 760px;
-      margin: 0 auto;
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 32px 28px;
-      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+      border-radius: 24px;
+      max-width: 760px;
+      width: 100%;
+      padding: 40px 36px;
+      box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.08);
     }
-
-    header {
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 20px;
+    .back-link {
+      display: inline-block;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--primary);
+      text-decoration: none;
       margin-bottom: 24px;
     }
-
-    .badge {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      padding: 4px 12px;
-      border-radius: 999px;
-      background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
-      color: #ffffff;
-      margin-bottom: 12px;
-    }
-
-    h1 {
-      font-size: 1.8rem;
-      line-height: 1.25;
-      margin-bottom: 6px;
-    }
-
-    .updated {
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    section {
-      margin-bottom: 20px;
-    }
-
-    h2 {
-      font-size: 1.12rem;
-      color: #e2e8f0;
-      margin-bottom: 6px;
-    }
-
-    p {
-      color: #cbd5e1;
-      font-size: 0.98rem;
-    }
-
-    a.inline-link {
-      color: #38bdf8;
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    a.inline-link:hover {
+    .back-link:hover {
+      color: var(--primary-hover);
       text-decoration: underline;
     }
-
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 28px;
-      padding-top: 22px;
-      border-top: 1px solid var(--border);
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 11px 20px;
-      border-radius: 12px;
-      font-weight: 600;
-      font-size: 0.95rem;
-      text-decoration: none;
-      transition: transform 0.15s ease, opacity 0.15s ease;
-    }
-
-    .btn:hover {
-      transform: translateY(-1px);
-      opacity: 0.92;
-    }
-
-    .btn-primary {
-      background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
-      color: #ffffff;
-    }
-
-    .btn-secondary {
-      background: rgba(148, 163, 184, 0.14);
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
       color: var(--text);
-      border: 1px solid var(--border);
     }
-
-    footer {
-      text-align: center;
+    .meta {
+      font-size: 13px;
       color: var(--muted);
-      font-size: 0.85rem;
-      margin-top: 20px;
+      margin-bottom: 24px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
     }
-
-    @media (max-width: 480px) {
-      .container {
-        padding: 24px 18px;
-      }
-      .btn {
-        width: 100%;
-      }
+    p {
+      font-size: 15px;
+      line-height: 1.65;
+      color: #334155;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 26px;
+      margin-bottom: 10px;
+    }
+    ul {
+      margin: 0 0 16px 20px;
+      color: #334155;
+      font-size: 15px;
+      line-height: 1.65;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+    footer a {
+      color: var(--muted);
+      font-weight: 500;
+    }
+    footer a:hover {
+      color: var(--primary);
     }
   </style>
 </head>
 <body>
   <main class="container">
-    <header>
-      <span class="badge">HexaByte</span>
-      <h1>Termini di Servizio di CashBox</h1>
-      <p class="updated">Ultimo aggiornamento: Dicembre 2026</p>
-    </header>
+    <a href="index.html" class="back-link">← Torna alla pagina principale</a>
 
-    <section>
-      <h2>1. Accettazione dei Termini</h2>
-      <p>
-        Utilizzando l'applicazione web <strong>CashBox</strong>
-        (<a class="inline-link" href="https://cashbox-hb.web.app" target="_blank" rel="noopener noreferrer">https://cashbox-hb.web.app</a>),
-        l'utente accetta i presenti Termini di Servizio. Se non si accettano tali condizioni,
-        si prega di non utilizzare l'applicazione.
-      </p>
-    </section>
+    <h1>Termini e Condizioni d'Uso</h1>
+    <div class="meta">Ultimo aggiornamento: 31 dicembre 2026 · Applicazione: CashBox</div>
 
-    <section>
-      <h2>2. Descrizione del servizio</h2>
-      <p>
-        CashBox è uno strumento digitale pensato per l'organizzazione personale di cashback,
-        coupon, buoni e promemoria correlati, con possibilità di sincronizzazione su Google Drive.
-      </p>
-    </section>
+    <p>
+      L'accesso e l'utilizzo dell'applicazione web <strong>CashBox</strong>, sviluppata da <strong>HexaByte</strong>, sono regolati dai presenti Termini e Condizioni d'Uso. Utilizzando il servizio, l'utente accetta integralmente quanto riportato di seguito.
+    </p>
 
-    <section>
-      <h2>3. Responsabilità dell'utente</h2>
-      <p>
-        L'utente è l'unico responsabile dei dati, dei documenti e delle informazioni inserite
-        nell'applicazione, nonché della sicurezza del proprio account Google utilizzato per
-        l'autenticazione.
-      </p>
-    </section>
+    <h2>1. Descrizione del servizio</h2>
+    <p>
+      CashBox è uno strumento digitale personale concepito per aiutare l'utente a registrare, organizzare e monitorare iniziative di cashback, scontrini, gift card, premi e concorsi, integrando funzionalità di analisi automatica di regolamenti e ricevute tramite intelligenza artificiale e promemoria sulle scadenze.
+    </p>
 
-    <section>
-      <h2>4. Limitazione di responsabilità</h2>
-      <p>
-        L'applicazione viene fornita "così com'è" (<em>as is</em>), senza garanzie di disponibilità
-        continua o assenza di errori. Lo sviluppatore (<strong>HexaByte</strong>) non risponde di
-        eventuali perdite di dati, mancati rimborsi promozionali o interruzioni del servizio
-        derivanti dall'uso dell'app o da servizi esterni di terze parti.
-      </p>
-    </section>
+    <h2>2. Esclusione di consulenza o garanzie sui rimborsi</h2>
+    <p>
+      CashBox non sostituisce i regolamenti ufficiali delle iniziative promozionali né i documenti d'acquisto originali. L'estrazione automatica dei dati da scontrini o regolamenti tramite intelligenza artificiale ha scopo esclusivamente organizzativo e informativo: l'utente è tenuto a verificare sempre requisiti, date e modalità di partecipazione sui canali ufficiali dei promotori.
+    </p>
 
-    <section>
-      <h2>5. Contatti</h2>
-      <p>
-        Per segnalazioni o richieste di supporto relative al servizio è possibile scrivere a:
-        <a class="inline-link" href="mailto:cashbox-support@googlegroups.com">cashbox-support@googlegroups.com</a>.
-      </p>
-    </section>
+    <h2>3. Account e responsabilità dell'utente</h2>
+    <ul>
+      <li>L'utente è responsabile della custodia delle credenziali del proprio Account Google utilizzato per l'accesso;</li>
+      <li>L'utente garantisce la liceità dei documenti e delle immagini caricati e la veridicità dei dati inseriti nell'applicazione;</li>
+      <li>È vietato utilizzare l'applicazione per scopi illeciti o tentare di compromettere la sicurezza dell'infrastruttura.</li>
+    </ul>
 
-    <div class="actions">
-      <a class="btn btn-primary" href="https://cashbox-hb.web.app">Apri CashBox</a>
-      <a class="btn btn-secondary" href="mailto:cashbox-support@googlegroups.com">Contatta il supporto</a>
-    </div>
+    <h2>4. Disponibilità del servizio e limitazione di responsabilità</h2>
+    <p>
+      Il servizio è fornito "così com'è" (<em>as is</em>) e "secondo disponibilità". Pur adottando buone pratiche tecniche per garantire continuità e sicurezza, HexaByte non può assicurare l'assenza di interruzioni temporanee né risponde di eventuali errori di lettura automatica, mancate notifiche o esclusioni da concorsi e rimborsi. Si raccomanda di conservare sempre gli scontrini e i documenti originali.
+    </p>
+
+    <h2>5. Proprietà intellettuale</h2>
+    <p>
+      Il codice, il design, il marchio <strong>CashBox</strong> e l'identità <strong>HexaByte</strong> sono di proprietà del rispettivo sviluppatore. I documenti, gli scontrini e i dati inseriti dall'utente restano di esclusiva proprietà dell'utente stesso.
+    </p>
+
+    <h2>6. Modifiche ai Termini e contatti</h2>
+    <p>
+      HexaByte si riserva il diritto di aggiornare i presenti Termini in qualsiasi momento pubblicando la versione revisionata su questa pagina. Per informazioni o segnalazioni è possibile contattare il supporto tramite l'indirizzo email dedicato al progetto.
+    </p>
+
+    <footer>
+      © 2026 HexaByte · <a href="index.html">Home</a> · <a href="privacy.html">Informativa sulla Privacy</a>
+    </footer>
   </main>
-
-  <footer>
-    © 2026 HexaByte — CashBox
-  </footer>
 </body>
 </html>
